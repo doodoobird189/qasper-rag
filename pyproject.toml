@@ -1,0 +1,25 @@
+[project]
+name = "nlp-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "doodoobird189", email = "ethanjohnjoule@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "datasets>=5.2.0",
+    "langchain-text-splitters>=1.2.0",
+    "notebook>=7.6.5",
+    "pydantic>=2.14.4",
+    "qdrant-client[fastembed]>=1.20.0",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=6.3.0",
+]
+
+[project.scripts]
+nlp-rag = "nlp_rag:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
